@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.claude/
+
+# Original source PDF -- only generated accessible editions get published
+# (per project precedent: Ring of Fire / CSaWS / AVCJI).
+CSaWSBrief_EVs (1).pdf

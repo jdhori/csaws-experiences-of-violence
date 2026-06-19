@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="author" content="California Firearm Violence Research Center, UC Davis Health">
+<meta name="description" content="Accessible (WCAG 2.1 AA, PDF/UA-1) re-creation of the UC Davis CFVRC infographic Experiences of Violence in Daily Life (2020 CSaWS). Available as HTML, PDF, and Markdown.">
+<title>Experiences of Violence in Daily Life — Accessible Edition</title>
+<style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #444;
+    --surface: #ffffff;
+    --panel: #f1f5fa;
+    --border: #c4d3e4;
+    --accent: #0b2f55;
+    --link: #0a4f8a;
+    --link-visited: #6b2bb0;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--surface);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  }
+  .skip {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: var(--accent);
+    color: #fff;
+    padding: .6rem 1rem;
+    z-index: 10;
+  }
+  .skip:focus { left: 0; }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: clamp(1.5rem, 1rem + 3vw, 4rem) 1.25rem 5rem; }
+  header { border-bottom: 2px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+  h1 { font-size: clamp(1.7rem, 1.3rem + 2vw, 2.6rem); line-height: 1.15; margin: 0 0 .6rem; color: var(--accent); }
+  .byline { color: var(--muted); margin: 0; }
+  h2 { font-size: 1.35rem; margin: 2.5rem 0 1rem; color: var(--accent); }
+  p { margin: 0 0 1rem; }
+  a { color: var(--link); }
+  a:visited { color: var(--link-visited); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  ul.formats { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+  ul.formats li {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--panel);
+    padding: 1.1rem 1.25rem;
+  }
+  ul.formats a.fmt { font-weight: 700; font-size: 1.1rem; text-decoration: none; }
+  ul.formats a.fmt:hover, ul.formats a.fmt:focus-visible { text-decoration: underline; }
+  ul.formats .desc { display: block; color: var(--muted); font-size: .95rem; margin-top: .25rem; }
+  .note { background: var(--panel); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 6px 6px 0; }
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
+  footer a { color: var(--link); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header>
+    <p class="byline">California Firearm Violence Research Center &middot; UC Davis Health &middot; August 2022</p>
+    <h1>Experiences of Violence in Daily Life</h1>
+    <p class="byline">Results from the 2020 California Safety and Wellbeing Survey (CSaWS)</p>
+  </header>
+
+  <main id="main">
+    <p>
+      This is a faithful, accessible re-creation of a two-page public-health infographic,
+      conforming to <strong>WCAG&nbsp;2.1 Level&nbsp;AA</strong>; the PDF additionally targets
+      <strong>PDF/UA-1</strong>. Each chart is paired with a real data table so the figures
+      are available to screen readers. Choose the format that suits your device or assistive
+      technology &mdash; the text and data are identical across all three.
+    </p>
+
+    <h2>Read or download</h2>
+    <ul class="formats">
+      <li>
+        <a class="fmt" href="document/CSaWS_ExperiencesOfViolence.html">Read online (HTML)</a>
+        <span class="desc">Self-contained accessible web page. Best for screen readers and reflow at any zoom.</span>
+      </li>
+      <li>
+        <a class="fmt" href="document/CSaWS_ExperiencesOfViolence_accessible.pdf">Download the PDF (PDF/UA-1)</a>
+        <span class="desc">Tagged, accessible PDF with a structured outline and document title.</span>
+      </li>
+      <li>
+        <a class="fmt" href="document/CSaWS_ExperiencesOfViolence.md">Download the Markdown</a>
+        <span class="desc">Plain-text source with data tables; renders on GitHub and in any editor.</span>
+      </li>
+    </ul>
+
+    <h2>About this edition</h2>
+    <p class="note">
+      Every figure printed in the original is transcribed <strong>exactly</strong>. Where the
+      original charts print no numeric data labels &mdash; the race/ethnicity bars and the age
+      trend lines &mdash; values are given as clearly marked approximations or as trend direction
+      only; <strong>no numbers were invented</strong>. The peer-reviewed source study is
+      <a href="https://doi.org/10.1186/s40621-021-00367-1">openly available (DOI 10.1186/s40621-021-00367-1)</a>
+      so anyone can verify the exact figures. The only editorial addition is a clearly labeled
+      note and a 988 Suicide &amp; Crisis Lifeline reference. This edition is not affiliated with
+      or endorsed by UC&nbsp;Davis.
+    </p>
+  </main>
+
+  <footer>
+    <p>
+      Originally published by the California Firearm Violence Research Center, UC&nbsp;Davis Health.
+      This accessible edition reproduces the source faithfully for assistive-technology users;
+      copyright in the underlying content remains with the original authors and publisher.
+    </p>
+  </footer>
+</div>
+</body>
+</html>
